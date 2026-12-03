@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" type="text/css" href="css/style.css">
+<title>Pamestos knygos paraiška</title>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="home.html">Mano biblioteka</a>
+      <nav aria-label="Main">
+        <a href="home.html">Pagrindinis</a>
+        <a href="/logout">Atsijungti</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="login-card wide" aria-labelledby="page-title">
+      <a class="back" href="home.html">&larr; Atgal į pagrindinį</a>
+      <h1 id="page-title">Pamestos knygos paraiška</h1>
+      <p class="lead">Užpildykite formą, kad pranešti apie pamestą knygą.</p>
+
+      <form action="/lost" method="post">
+        <div class="field">
+          <label for="book">Knyga</label>
+          <select id="book" name="book_id" required>
+            <option value="">Pasirinkite knygą</option>
+            <!-- Parinktis turėtų generuoti serveris -->
+            <option value="1">Pavyzdinė knyga 1</option>
+            <option value="2">Pavyzdinė knyga 2</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="lost-date">Pametimo data</label>
+          <input type="date" id="lost-date" name="lost_date" required>
+        </div>
+
+        <div class="field">
+          <label for="details">Aplinkybės</label>
+          <textarea id="details" name="details" required></textarea>
+        </div>
+
+        <button type="submit" class="btn">Pateikti paraišką</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <span>&copy; 2026 Saulė Gradeckaitė PI25</span>
+    </div>
+  </footer>
+
+</body>
+</html>

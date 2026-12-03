@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" type="text/css" href="css/style.css">
+<title>Paskyros nustatymai</title>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="home.html">Mano biblioteka</a>
+      <nav aria-label="Main">
+        <a href="home.html">Pagrindinis</a>
+        <a href="/logout">Atsijungti</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="login-card wide" aria-labelledby="page-title">
+      <a class="back" href="home.html">&larr; Atgal į pagrindinį</a>
+      <h1 id="page-title">Paskyros nustatymai</h1>
+
+      <h2 class="section-title" style="margin-top:20px;border-top:0;padding-top:0;">Keisti el. paštą</h2>
+      <form action="/account/email" method="post">
+        <div class="field">
+          <label for="new-email">Naujas el. paštas</label>
+          <input type="email" id="new-email" name="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="email-password">Slaptažodis</label>
+          <input type="password" id="email-password" name="password" autocomplete="current-password" required>
+        </div>
+        <button type="submit" class="btn">Išsaugoti el. paštą</button>
+      </form>
+
+      <h2 class="section-title">Keisti slaptažodį</h2>
+      <form action="/account/password" method="post">
+        <div class="field">
+          <label for="old-password">Dabartinis slaptažodis</label>
+          <input type="password" id="old-password" name="old_password" autocomplete="current-password" required>
+        </div>
+        <div class="field">
+          <label for="new-password">Naujas slaptažodis</label>
+          <input type="password" id="new-password" name="new_password" autocomplete="new-password" required>
+        </div>
+        <div class="field">
+          <label for="repeat-password">Pakartokite naują slaptažodį</label>
+          <input type="password" id="repeat-password" name="repeat_password" autocomplete="new-password" required>
+        </div>
+        <button type="submit" class="btn">Išsaugoti slaptažodį</button>
+      </form>
+
+      <h2 class="section-title">Atsijungti</h2>
+      <a class="logout" href="login.html">Atsijungti nuo paskyros</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <span>&copy; 2026 Saulė Gradeckaitė PI25</span>
+    </div>
+  </footer>
+
+</body>
+</html>
